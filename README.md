@@ -48,7 +48,7 @@ history. It is the same demo [OpenVaultDB](https://github.com/openvaultdb/ovdb) 
 
 We build with our own tooling:
 
-- **[SpecScore](https://specscore.md)** — specify requirements as `SpecScore.md` artifacts
+- **[SpecsCore](https://specscore.md)** — specify requirements as `SpecsCore.md` artifacts
 - **[SpecStudio](https://specscore.studio)** — author & manage specs across their lifecycle
 - **[inGitDB](https://ingitdb.com)** — store structured data in Git where applicable
 - **[DALgo](https://dalgo.io)** — data access layer for Go

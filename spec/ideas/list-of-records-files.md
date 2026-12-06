@@ -167,7 +167,7 @@ ordering.
 | Should-be-true | Deterministic output ordering (rows in record order, keys per `columns_order`) keeps Git diffs minimal. | Edit one row; confirm only that row's lines change in `git diff`. |
 | Might-be-true | Users want individually-addressable records in array files (vs. treating the whole file as a blob). | Instrument/ask after MVP; if files are append-only logs, addressing may matter less. |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create (likely under a `record-format/` or
   `record-layout/` umbrella in `spec/features/`):**

@@ -18,7 +18,7 @@ How might we restructure the ingitdb CLI verb surface around SQL keywords (selec
 
 ## Context
 
-Today two commands (read record, query) overlap with SQL's SELECT for single-collection schema-aware access; delete is overloaded across records (DELETE) and schema objects (DROP); create record carries unique flag semantics that don't echo INSERT. The find verb is genuinely distinct — it searches across multiple collections that may have different schemas — and survives the redesign on its own merit. The pre-1.0 status of the CLI permits a hard rename without an aliasing tax. SpecScore feature specs in spec/features/cli/ already use SQL-flavored language (--from, --where) for the draft query command, so this idea formalizes a convention rather than inventing one.
+Today two commands (read record, query) overlap with SQL's SELECT for single-collection schema-aware access; delete is overloaded across records (DELETE) and schema objects (DROP); create record carries unique flag semantics that don't echo INSERT. The find verb is genuinely distinct — it searches across multiple collections that may have different schemas — and survives the redesign on its own merit. The pre-1.0 status of the CLI permits a hard rename without an aliasing tax. SpecsCore feature specs in spec/features/cli/ already use SQL-flavored language (--from, --where) for the draft query command, so this idea formalizes a convention rather than inventing one.
 
 ## Recommended Direction
 
@@ -63,7 +63,7 @@ Replace the existing verb surface with select, insert, update, delete, drop in o
 | Might-be-true | The TUI can adopt the SQL verb vocabulary in a follow-up without re-architecting its command palette | Spike a single TUI screen using the new verbs after MVP CLI lands |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:**
   - `cli/select` (replaces `cli/read-record` and `cli/query`)

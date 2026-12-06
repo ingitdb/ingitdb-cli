@@ -81,7 +81,7 @@ Verification: round-trip a 3-table demo project (with flat-only schemas) through
 - Per-subdirectory format overrides — covered today by per-collection settings; subdirectory granularity is not added.
 - Supporting nested or array-valued fields in CSV — the writer fails cleanly with a typed error in MVP; flattening to a wide schema is a consumer choice.
 - Performance benchmarking of parsers across formats — defer; correctness first.
-- Re-specifying the existing six formats in SpecScore Feature files — useful documentation hygiene but out of scope for this Idea. Could be a separate `record-formats-catalog` documentation Feature later.
+- Re-specifying the existing six formats in SpecsCore Feature files — useful documentation hygiene but out of scope for this Idea. Could be a separate `record-formats-catalog` documentation Feature later.
 
 ## Key Assumptions to Validate
 
@@ -97,7 +97,7 @@ Verification: round-trip a 3-table demo project (with flat-only schemas) through
 | Should-be-true | The `--format` CLI flag is more useful than confusing on project- and collection-creation commands. Users won't be surprised when a flag value differs from the project default. | UX walkthrough with a representative user (or rubber-duck): does the flag's behavior match their mental model? |
 | Might-be-true | The seven-format menu is too large; users will get confused choosing. | Defer; instrument format-choice frequency after MVP ships. If 90% pick yaml/json, the rest are arguably "expert opt-ins" and that's fine. |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create (likely as siblings or under a `record-format/` umbrella in `spec/features/`):**
   - **CSV support** in `pkg/dalgo2ingitdb` and `pkg/dalgo2ghingitdb` (Feature spec TBD). Includes the new `RecordFormatCSV` constant, validation rule restricting `RecordType: ListOfRecords`, and read/write implementations.

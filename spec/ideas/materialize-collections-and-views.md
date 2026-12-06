@@ -56,7 +56,7 @@ A single flat `ingitdb materialize` that: (1) regenerates all collection READMEs
 | Should-be-true | a glob list is the right targeting grammar for both flags (vs plain IDs) | confirm `docs update`'s existing glob semantics map onto `--collections` and read naturally for `--views` |
 | Might-be-true | nobody depends on `docs update` as a stable scripted entry point that a deprecation would break | grep CI configs and docs for `docs update` usage |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** none — folds into the existing `cli/materialize` feature
 - **Existing Features affected:** `cli/materialize` (rewritten around this design); `docs update` (deprecated, folded in)

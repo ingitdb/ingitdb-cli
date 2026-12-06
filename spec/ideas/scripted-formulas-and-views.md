@@ -58,7 +58,7 @@ A two-to-three-week spike: a `formula` attribute on a `ColumnDef` (in the collec
 | Might-be-true | The same engine and sandbox extend cleanly to Phase-2 view-scripting mode without a redesign | Prototype a minimal view script reusing the formula-mode runtime; confirm the API generalizes |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** a computed-fields (formula mode) Feature for the MVP; a later scripted-views Feature for Phase 2
 - **Existing Features affected:** record-format and output-formats (select must surface computed columns); shared-cli-flags (whether computed columns are usable in `--where`/`order_by`); view materialization (Phase 2)

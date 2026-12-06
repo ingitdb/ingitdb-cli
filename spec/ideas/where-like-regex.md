@@ -92,7 +92,7 @@ Pending direction selection. The smallest sensible MVP is one new --where operat
 | Might-be-true | Case-insensitive matching needs its own flag (`-i` or `--ignore-case`) rather than being baked into the operator (e.g. `~~=`) | Defer; revisit when a real script needs it |
 | Might-be-true | Approach D (multiple per-shape operators) is worth the surface for the prefix/suffix common cases vs always-regex | Defer; ship the chosen MVP first |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** none new; this Idea updates the existing `shared-cli-flags` feature with new requirements under "Operators in `--where`".
 - **Existing Features affected:**

@@ -135,7 +135,7 @@ demand surfaces.
 | Should-be-true | `table` as an alias for `collection` is enough SQL ergonomics; no demand for `ingitdb describe table users` with `table` as the canonical kind. | Watch CLI usage telemetry / docs questions for 1–2 releases. |
 | Might-be-true | The enriched `_meta` block (views/subcollections name lists) is worth the extra walk over `$views/` and the subcollections directory. | If users only ever pipe `definition:` into jq and ignore `_meta`, consider a `--no-meta` flag or moving `_meta` behind a verbosity flag. |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** `cli/describe` — feature spec to be
   authored on promotion. Will reference `pkg/dalgo2ingitdb`'s
