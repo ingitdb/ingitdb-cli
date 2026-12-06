@@ -68,7 +68,7 @@ The MVP MUST also demonstrate cross-format persistence: feeding `--format=jsonl`
 | Might-be-true | `--format` should default to the collection's storage format when stdin is non-TTY and `--data`/`--edit`/`--empty` are all absent | defer; explicit `--format` is the MVP contract |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** none — this is an enhancement to [`cli/insert`](../features/cli/insert/README.md). May warrant a sub-feature spec for the stream-format grammar.
 - **Existing Features affected:** [`cli/insert`](../features/cli/insert/README.md) (adds `--format`, defines mutual exclusion with `--data`/`--edit`/`--empty`); [`shared-cli-flags`](../features/shared-cli-flags/README.md) (`$id` pseudo-field semantics carry into the stream); possibly [`output-formats`](../features/output-formats/README.md) for the shared `--format` registry.

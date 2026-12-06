@@ -5,7 +5,7 @@ status: Implementing
 
 # Feature: Install
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb-cli/spec/features/cli/install?op=request-change) |
 **Status:** Implementing
 **Source Ideas:** —
 
@@ -31,7 +31,7 @@ relevance matrix), and each of those CLIs' own `install` command lists
 `ingitdb` in turn. Without `ingitdb install` itself, a user of one of those
 CLIs could discover and install `ingitdb`, but a user who started from
 `ingitdb` had no equivalent way to discover DataTug, OpenVaultDB, Synchestra
-or SpecScore, or to install any of them consistently with how they installed
+or SpecsCore, or to install any of them consistently with how they installed
 `ingitdb` — the same asymmetry [self-update](../self-update/README.md)'s
 Problem section describes for the download-verify-swap machinery, one layer
 up.

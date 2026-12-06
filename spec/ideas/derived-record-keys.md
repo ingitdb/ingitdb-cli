@@ -132,7 +132,7 @@ key.
 | Might-be-true | Users will want additional transforms such as lower-case, trim, replacement maps, or field omission. | Defer until at least two real schemas need them; collect examples before expanding the transform grammar. |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** likely a `record-key/derived-keys` Feature
   covering schema shape, resolver behavior, validation, and insert integration.

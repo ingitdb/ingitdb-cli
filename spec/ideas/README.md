@@ -4,7 +4,7 @@ format: https://specscore.md/ideas-index-specification
 
 # Ideas
 
-Raw ideas explored before promotion to a SpecScore Feature. Each idea is a one-pager covering
+Raw ideas explored before promotion to a SpecsCore Feature. Each idea is a one-pager covering
 the problem statement, recommended direction, alternatives considered, MVP scope, and what we
 are explicitly not doing.
 

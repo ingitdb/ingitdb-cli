@@ -66,7 +66,7 @@ body → `$content`. The `--edit` flag is in scope for MVP; bulk import is not.
 | Might-be-true | `--edit` without `--id` (prompt post-edit) would be valuable | defer; gather feedback after MVP ships |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** none — this is an enhancement to `cli/create-record`
 - **Existing Features affected:** [cli/create-record](../features/cli/create-record/README.md)

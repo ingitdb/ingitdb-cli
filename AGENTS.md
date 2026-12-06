@@ -108,9 +108,9 @@ docs: update installation instructions
 
 See [Conventional Commits specification](https://www.conventionalcommits.org/en/v1.0.0/) for full details.
 
-## Spec Workflow (SpecScore)
+## Spec Workflow (SpecsCore)
 
-This project uses [SpecScore](https://specscore.md) to track feature specifications.
+This project uses [SpecsCore](https://specscore.md) to track feature specifications.
 The `specscore` CLI is installed at `$(go env GOPATH)/bin/specscore`.
 
 **Directory layout:**

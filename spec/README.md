@@ -1,6 +1,6 @@
 # Specification
 
-This directory contains the SpecScore specification artifacts for **ingitdb-cli**.
+This directory contains the SpecsCore specification artifacts for **ingitdb-cli**.
 
 ## Structure
 

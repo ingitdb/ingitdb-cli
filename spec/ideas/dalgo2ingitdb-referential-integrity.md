@@ -53,7 +53,7 @@ A focused DALgo transaction change that prevents new broken references and block
 | Might-be-true | DALgo callers expect constraint failures to be ordinary returned errors, not panics or partial transaction writes. | Review existing DALgo error patterns and assert failed writes leave the filesystem unchanged. |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** A DALgo write-time referential-integrity feature under `spec/features/`.
 - **Existing Features affected:** `spec/features/dalgo2ingitdb-dbschema-ddl-coverage/README.md`
