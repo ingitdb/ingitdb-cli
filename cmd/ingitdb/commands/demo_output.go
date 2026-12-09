@@ -3,7 +3,9 @@ package commands
 // specscore: feature/cli/demo
 
 import (
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/jsontext"
+	jsonv2 "encoding/json/v2"
 	"fmt"
 	"io"
 	"slices"
@@ -131,7 +133,9 @@ func writeDemoResult(w io.Writer, result demoResult, format, goos string) error 
 	var out []byte
 	switch format {
 	case "json":
-		out, _ = json.MarshalIndent(result, "", "  ")
+		v1Opts := jsonv1.DefaultOptionsV1()
+		indentOpt := jsontext.WithIndent("  ")
+		out, _ = jsonv2.Marshal(result, v1Opts, indentOpt)
 		out = append(out, '\n')
 	case "yaml":
 		out, _ = yaml.Marshal(result)

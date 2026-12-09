@@ -3,7 +3,9 @@ package commands
 // specscore: feature/cli/select
 
 import (
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/jsontext"
+	jsonv2 "encoding/json/v2"
 	"fmt"
 	"io"
 
@@ -24,7 +26,9 @@ func writeSingleRecord(w io.Writer, record map[string]any, format string, column
 		_, err := w.Write(out)
 		return err
 	case "json":
-		out, _ := json.MarshalIndent(record, "", "  ")
+		v1Opts := jsonv1.DefaultOptionsV1()
+		indentOpt := jsontext.WithIndent("  ")
+		out, _ := jsonv2.Marshal(record, v1Opts, indentOpt)
 		_, err := fmt.Fprintf(w, "%s\n", out)
 		return err
 	case "csv":
