@@ -3,7 +3,9 @@ package commands
 // specscore: feature/cli/describe
 
 import (
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/jsontext"
+	jsonv2 "encoding/json/v2"
 	"fmt"
 	"io"
 	"os"
@@ -224,7 +226,9 @@ func emitNode(w io.Writer, node *yaml.Node, format string) error {
 	case "json":
 		var v any
 		_ = node.Decode(&v)
-		raw, _ := json.MarshalIndent(v, "", "  ")
+		v1Opts := jsonv1.DefaultOptionsV1()
+		indentOpt := jsontext.WithIndent("  ")
+		raw, _ := jsonv2.Marshal(v, v1Opts, indentOpt)
 		_, _ = fmt.Fprintln(w, string(raw))
 		return nil
 	default:

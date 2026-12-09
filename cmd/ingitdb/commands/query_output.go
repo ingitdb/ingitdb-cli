@@ -4,7 +4,9 @@ package commands
 
 import (
 	"encoding/csv"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/jsontext"
+	jsonv2 "encoding/json/v2"
 	"fmt"
 	"io"
 	"strings"
@@ -45,7 +47,8 @@ func formatCSVCell(v any) string {
 	}
 	switch v.(type) {
 	case map[string]any, []any:
-		b, err := json.Marshal(v)
+		v1Opts := jsonv1.DefaultOptionsV1()
+		b, err := jsonv2.Marshal(v, v1Opts)
 		if err != nil {
 			return fmt.Sprintf("%v", v)
 		}
@@ -57,7 +60,9 @@ func formatCSVCell(v any) string {
 
 // writeJSON writes records as an indented JSON array.
 func writeJSON(w io.Writer, records []map[string]any) error {
-	out, _ := json.MarshalIndent(records, "", "  ")
+	v1Opts := jsonv1.DefaultOptionsV1()
+	indentOpt := jsontext.WithIndent("  ")
+	out, _ := jsonv2.Marshal(records, v1Opts, indentOpt)
 	_, err := fmt.Fprintf(w, "%s\n", out)
 	return err
 }

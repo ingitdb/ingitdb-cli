@@ -4,7 +4,8 @@ package commands
 
 import (
 	"context"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	jsonv2 "encoding/json/v2"
 	"fmt"
 	"io"
 	"os"
@@ -266,7 +267,12 @@ func gitShow(ctx context.Context, dirPath, ref, relPath string) []byte {
 func renderDiff(w io.Writer, report *diffReport, depth, format string) error {
 	switch format {
 	case "json":
-		return json.NewEncoder(w).Encode(diffView(report, depth))
+		view := diffView(report, depth)
+		v1Opts := jsonv1.DefaultOptionsV1()
+		raw, _ := jsonv2.Marshal(view, v1Opts)
+		raw = append(raw, '\n')
+		_, err := w.Write(raw)
+		return err
 	case "yaml", "yml":
 		return yaml.NewEncoder(w).Encode(diffView(report, depth))
 	case "toml":
