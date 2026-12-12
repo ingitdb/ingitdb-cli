@@ -3,31 +3,31 @@ module github.com/ingitdb/ingitdb-cli
 go 1.27.0
 
 require (
-	charm.land/bubbletea/v2 v2.2.0
+	charm.land/bubbletea/v2 v2.3.0
 	charm.land/fang/v2 v2.1.0
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/charmbracelet/x/term v0.2.2
-	github.com/dal-go/dalgo v0.105.1
+	github.com/dal-go/dalgo v0.105.3
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
-	github.com/datatug/cliformat v0.0.10
+	github.com/datatug/cliformat v0.0.11
 	github.com/ingitdb/dalgo2ingitdb v0.9.9
 	github.com/ingitdb/dalgo2ingitdb4github v0.4.9
-	github.com/ingitdb/dalgo2ingitdb4local v0.3.14
+	github.com/ingitdb/dalgo2ingitdb4local v0.3.15
 	github.com/ingitdb/ingitdb-go/ingitdb v0.11.4
 	github.com/ingr-io/ingr-go v0.0.2
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/rivo/uniseg v0.4.7
 	github.com/spf13/cobra v1.10.2
-	github.com/strongo/buildinfo v0.3.11
+	github.com/strongo/buildinfo v0.3.13
 	github.com/strongo/cli-helpers v0.27.3
 	go.uber.org/mock v0.6.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
 	charm.land/tone v0.2.0 // indirect
-	github.com/RoaringBitmap/roaring/v2 v2.32.1 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.33.3 // indirect
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94 // indirect
