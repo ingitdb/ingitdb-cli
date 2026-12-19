@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implementing
 ---
 
@@ -461,4 +461,4 @@ folders are under `/var`, a link to `/private/var`)
 - Should an `ingitdb demo reset` restore the seed data, as asked for `ovdb demo`?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -109,4 +109,4 @@ Pending direction selection. The smallest sensible MVP is one new --where operat
 - Should pattern operators support `$id` (e.g. `--where='$id~=^us-'`)? Author leans yes for parity with comparison operators.
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

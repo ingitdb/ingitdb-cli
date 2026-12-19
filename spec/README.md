@@ -29,4 +29,4 @@ specscore feature list             # list features and their status
 None at this time.
 
 ---
-*This document follows the https://specscore.md/spec-root-specification*
+*This document follows the https://specscore.org/spec-root-specification*

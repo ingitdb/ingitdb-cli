@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/plan-specification
+format: https://specscore.org/plan-specification
 status: Implemented
 ---
 
@@ -59,4 +59,4 @@ Before deleting a parent record, scan collections with FK columns that reference
 - Should the implementation introduce exported sentinel errors for FK failures now, or keep them as deterministic wrapped errors until callers need type assertions?
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

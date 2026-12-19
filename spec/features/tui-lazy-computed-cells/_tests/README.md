@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/scenarios-index-specification
+format: https://specscore.org/scenarios-index-specification
 ---
 
 # Rehearse Scenarios: TUI lazy computed-cell evaluation
@@ -28,4 +28,4 @@ One stub per acceptance criterion; each carries a `## TODO` checklist until wire
 None at this time.
 
 ---
-*This document follows the https://specscore.md/scenarios-index-specification*
+*This document follows the https://specscore.org/scenarios-index-specification*

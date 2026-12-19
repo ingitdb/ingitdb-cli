@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -76,4 +76,4 @@ Source files implementing this feature (annotated with
 - Should `list collections` emit JSON when `--format=json` is passed (consistent with `read record`)?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

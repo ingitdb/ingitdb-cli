@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -64,4 +64,4 @@ A focused DALgo transaction change that prevents new broken references and block
 - Should FK error messages include the child collection, field, and offending value in a stable format for callers to assert against?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

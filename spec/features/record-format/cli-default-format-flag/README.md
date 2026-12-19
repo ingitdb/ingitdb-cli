@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -100,4 +100,4 @@ ACs are testable via `go test ./cmd/ingitdb/commands/...`. No external scaffoldi
 - **Conflict with future `--format` flag.** When `ingitdb create-collection --format=...` is eventually added (out of this Feature's scope), the naming will naturally distinguish project-level (`--default-format`) from collection-level (`--format`). Document this naming convention in the `setup` command's godoc.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

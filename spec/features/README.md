@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/features-index-specification
+format: https://specscore.org/features-index-specification
 ---
 
 # Features
@@ -135,7 +135,7 @@ Enforces existing `foreign_key` metadata in DALgo write transactions. Child writ
 - None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
 
 ---
-*This document follows the https://specscore.md/features-index-specification*
+*This document follows the https://specscore.org/features-index-specification*

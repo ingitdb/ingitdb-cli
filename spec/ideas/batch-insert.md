@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -83,4 +83,4 @@ The MVP MUST also demonstrate cross-format persistence: feeding `--format=jsonl`
 - Does materialization of local views need to be deferred until after the entire batch commits, or run incrementally? (The Recommended Direction says "once after the commit" — confirm this is acceptable for views that watch large collections.)
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

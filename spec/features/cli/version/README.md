@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -97,4 +97,4 @@ Running `ingitdb version` always exits with status `0` on a working install. CI 
 - Should the command include the Go runtime version and OS/arch (as `go version` does)?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

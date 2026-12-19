@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/update/](../update/README.md). The `ingitdb update record` command has been renamed to `ingitdb update`. This document is preserved as a historical record.
 ---
 
@@ -70,4 +70,4 @@ With a valid token, `ingitdb update record --remote=github.com/owner/repo --id=c
 - Should the patch be deep-merged into nested maps, or remain shallow at the top level?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

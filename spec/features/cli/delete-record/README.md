@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/delete/](../delete/README.md). The `ingitdb delete record` command has been removed; use `ingitdb delete --id=...` instead. This document is preserved as a historical record.
 ---
 
@@ -70,4 +70,4 @@ Given a `MapOfIDRecords` collection whose shared file contains keys `ie` and `gb
 - None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

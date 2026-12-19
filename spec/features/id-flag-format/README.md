@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -73,4 +73,4 @@ When both `geo` and `geo.nations` are declared collections, `--id=geo.nations/ie
 - Should `--id` validation produce a structured error code distinct from generic flag errors?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

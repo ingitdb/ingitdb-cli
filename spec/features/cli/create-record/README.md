@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/insert/](../insert/README.md). The `ingitdb create record` command has been removed; use `ingitdb insert --into=... --key=...` instead. This document is preserved as a historical record.
 ---
 
@@ -262,4 +262,4 @@ tracked in `go test`.
 - `--edit` requires `--id` upfront. Prompting for ID after editing is deferred.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

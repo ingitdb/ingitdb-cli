@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -204,4 +204,4 @@ With `GIT_CORP_EXAMPLE_TOKEN` set and `--provider=github` (a self-hosted GitHub 
 - Should `--provider` accept a versioned id (e.g. `github@v3`) for hosts that expose multiple incompatible API generations, or is one id per provider sufficient?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

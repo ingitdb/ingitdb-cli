@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Withdrawn (deferred)
 ---
 
@@ -72,4 +72,4 @@ Not defined yet.
 - How should the command behave on rename or move events?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

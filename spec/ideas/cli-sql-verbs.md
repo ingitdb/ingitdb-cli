@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -90,4 +90,4 @@ Replace the existing verb surface with select, insert, update, delete, drop in o
 None at this time. (The `===` strict-comparison scope question was resolved during the `shared-cli-flags` feature spec: schema-declared date/time/timestamp columns trigger YAML-type-aware strict comparison; otherwise dates are compared as strings. See `shared-cli-flags#req:strict-equality-yaml-types`.)
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -81,4 +81,4 @@ When a conflict touches a source file (e.g. a hand-edited record YAML), `ingitdb
 - Should the command default `--resolve` to a curated set when run inside CI (detected via `GITHUB_ACTIONS` etc.)?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
