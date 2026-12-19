@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/select/](../select/README.md). The `ingitdb read record` command has been removed; use `ingitdb select --id=...` instead. This document is preserved as a historical record.
 ---
 
@@ -71,4 +71,4 @@ Given a local database with a record at `geo.nations/ie`, `ingitdb read record -
 - Should the command emit a structured "not found" error code distinct from generic failures?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -126,4 +126,4 @@ Verification: round-trip a 3-table demo project (with flat-only schemas) through
 - **Naming: `recordFormat` vs `defaultRecordFormat`.** Project-level field name. Defer to specify time.
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implementing
 ---
 
@@ -114,4 +114,4 @@ Deferred / not yet implemented:
 - Should the JSON output schema be versioned and documented as a stable contract?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

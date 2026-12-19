@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -168,4 +168,4 @@ No Rehearse stubs are scaffolded. Every acceptance criterion above has a direct 
 - Should FK error messages become a stable public error type in addition to deterministic text?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

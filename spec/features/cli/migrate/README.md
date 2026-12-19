@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Withdrawn (deferred) — scope and design are not clear enough to implement today. The feature may be revived once concrete migration use cases and patterns emerge. This document is preserved as a historical record of the original draft.
 ---
 
@@ -52,4 +52,4 @@ Not defined yet.
 - Should `migrate` support a multi-step path (e.g. v1 -> v2 -> v3 in one invocation)?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

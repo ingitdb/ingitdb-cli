@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -276,4 +276,4 @@ v0.46.0):
 - [tui-collection-screen-should-evaluate-only-painted-visible](../../ideas/seeds/tui-collection-screen-should-evaluate-only-painted-visible.md) — captured 2026-06-03 by specstudio:implement
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

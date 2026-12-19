@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -522,4 +522,4 @@ Source files implementing this feature (annotated with
 - **Default `RecordFile` value in `CreateCollection`.** The spec picks `{name: "{key}.yaml", format: yaml, type: "map[string]any"}` as the default. Plan-time: decide whether to expose a `WithRecordFileDef` option on `CreateCollection` so callers can specify a different format.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

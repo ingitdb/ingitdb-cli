@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -149,4 +149,4 @@ Given root collections `ext` and `spaces`, where `spaces` has subcollection `ext
 - Should `--only=definition` ignore record files entirely, or only skip schema enforcement on them?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

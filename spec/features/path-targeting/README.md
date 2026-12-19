@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -60,4 +60,4 @@ Any command supporting both flags rejects `--path=. --remote=github.com/owner/re
 - Should `--path` accept a URL-style scheme (e.g. `file://`) for symmetry with future remote storage backends?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

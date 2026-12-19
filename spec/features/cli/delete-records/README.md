@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/delete/](../delete/README.md). The `ingitdb delete records` command has been replaced by `ingitdb delete --from=... --where=...` (or `--all`). This document is preserved as a historical record.
 ---
 
@@ -56,4 +56,4 @@ Not defined yet.
 - Should there be a `--dry-run` flag that lists matches without deleting?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -646,4 +646,4 @@ The datatug-cli registers its kinds (the manifest index as derived, and the sect
    `ingitdb-go` Feature when the package is planned.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

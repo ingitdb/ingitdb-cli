@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Implemented
 ---
 
@@ -72,4 +72,4 @@ A two-to-three-week spike: a `formula` attribute on a `ColumnDef` (in the collec
 - Does formula mode bind only sibling fields, or also a small curated stdlib (string/number helpers) — and which builtins are explicitly disabled to preserve determinism?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -114,4 +114,4 @@ From the source Idea:
 - **`yml` vs `yaml`** — these are aliases today (both map to YAML parsing). When `default_record_format: yml` is written to `.ingitdb/settings.yaml`, does the validator accept it or canonicalize to `yaml`? Resolved in `project-default` Feature.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

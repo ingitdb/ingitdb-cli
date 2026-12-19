@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -337,4 +337,4 @@ rejected. `ingitdb select --from=countries --all` MUST be rejected.
   for streaming? Defer until streaming use case appears.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

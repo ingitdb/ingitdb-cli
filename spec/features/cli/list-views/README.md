@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implementing
 ---
 
@@ -72,4 +72,4 @@ Given views spread across several collections, when `ingitdb list views --in='/t
 - Should `list views` gain a `--remote` source like `list collections`, reading view definitions over the GitHub file reader?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

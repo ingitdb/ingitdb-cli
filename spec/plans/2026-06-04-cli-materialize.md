@@ -151,4 +151,4 @@ No ACs deferred.
 - `docs update` removal vs deprecated-alias: this plan only deprecates (keeps it working). Decide hard-removal in a follow-up after grepping CI/docs for `docs update` usage.
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

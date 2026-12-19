@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/select/](../select/README.md). The `ingitdb query` command has been replaced by `ingitdb select --from=... --where=...`. This document is preserved as a historical record.
 ---
 
@@ -58,4 +58,4 @@ Not defined yet.
 - Should the command support cross-collection joins, or remain single-collection only?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Withdrawn — moved to DataTug CLI. The `ingitdb find` command will not be implemented in this repo; the cross-tool record-search feature belongs in DataTug. This document is preserved as a historical record of the original design.
 ---
 
@@ -52,4 +52,4 @@ Not defined yet.
 - When multiple search flags are provided, is OR the right default, or should they AND together?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

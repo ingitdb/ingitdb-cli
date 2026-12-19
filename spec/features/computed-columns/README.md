@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
@@ -265,4 +265,4 @@ pending state. The foreign-key ACs depend on the referential-integrity engine.
   Feature adding them must decide which representation a formula returns.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

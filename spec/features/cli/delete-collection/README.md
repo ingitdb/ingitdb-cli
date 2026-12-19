@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Superseded by [spec/features/cli/drop/](../drop/README.md). The `ingitdb delete collection` command has been replaced by `ingitdb drop collection <name>`. This document is preserved as a historical record.
 ---
 
@@ -50,4 +50,4 @@ Not defined yet.
 - Should `delete collection` support `--remote`?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
