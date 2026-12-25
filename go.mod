@@ -7,13 +7,13 @@ require (
 	charm.land/fang/v2 v2.1.0
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/charmbracelet/x/term v0.2.2
-	github.com/dal-go/dalgo v0.105.5
+	github.com/dal-go/dalgo v0.105.6
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/datatug/cliformat v0.0.13
-	github.com/ingitdb/dalgo2ingitdb v0.9.9
-	github.com/ingitdb/dalgo2ingitdb4github v0.4.9
-	github.com/ingitdb/dalgo2ingitdb4local v0.3.15
-	github.com/ingitdb/ingitdb-go/ingitdb v0.11.5
+	github.com/ingitdb/dalgo2ingitdb v0.9.10
+	github.com/ingitdb/dalgo2ingitdb4github v0.4.10
+	github.com/ingitdb/dalgo2ingitdb4local v0.3.17
+	github.com/ingitdb/ingitdb-go/ingitdb v0.11.6
 	github.com/ingr-io/ingr-go v0.0.2
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/rivo/uniseg v0.4.7
@@ -27,7 +27,7 @@ require (
 
 require (
 	charm.land/tone v0.2.0 // indirect
-	github.com/RoaringBitmap/roaring/v2 v2.34.0 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.36.0 // indirect
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94 // indirect
