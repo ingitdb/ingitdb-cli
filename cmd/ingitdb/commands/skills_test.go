@@ -93,6 +93,10 @@ func TestSkillsSyncErrors_Conflict(t *testing.T) {
 func TestSkillsSync_DryRun(t *testing.T) {
 	t.Parallel()
 	tmpDir := t.TempDir()
+	tmpDir, err := filepath.EvalSymlinks(tmpDir)
+	if err != nil {
+		t.Fatalf("resolve temporary directory: %v", err)
+	}
 	targetDir := filepath.Join(tmpDir, "skills")
 
 	cmd := Skills("1.0.0")
@@ -119,6 +123,10 @@ func TestSkillsSync_DryRun(t *testing.T) {
 func TestSkillsSync_RealInstall(t *testing.T) {
 	t.Parallel()
 	tmpDir := t.TempDir()
+	tmpDir, err := filepath.EvalSymlinks(tmpDir)
+	if err != nil {
+		t.Fatalf("resolve temporary directory: %v", err)
+	}
 	targetDir := filepath.Join(tmpDir, "skills")
 
 	cmd := Skills("1.0.0")
