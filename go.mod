@@ -3,22 +3,22 @@ module github.com/ingitdb/ingitdb-cli
 go 1.27.0
 
 require (
-	charm.land/bubbletea/v2 v2.4.1
+	charm.land/bubbletea/v2 v2.5.0
 	charm.land/fang/v2 v2.1.0
-	charm.land/lipgloss/v2 v2.1.1
+	charm.land/lipgloss/v2 v2.1.2
 	github.com/charmbracelet/x/term v0.2.2
-	github.com/dal-go/dalgo v0.105.5
+	github.com/dal-go/dalgo v0.105.8
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
-	github.com/datatug/cliformat v0.0.13
-	github.com/ingitdb/dalgo2ingitdb v0.9.9
-	github.com/ingitdb/dalgo2ingitdb4github v0.4.9
-	github.com/ingitdb/dalgo2ingitdb4local v0.3.15
-	github.com/ingitdb/ingitdb-go/ingitdb v0.11.5
+	github.com/datatug/cliformat v0.0.15
+	github.com/ingitdb/dalgo2ingitdb v0.9.12
+	github.com/ingitdb/dalgo2ingitdb4github v0.4.12
+	github.com/ingitdb/dalgo2ingitdb4local v0.3.17
+	github.com/ingitdb/ingitdb-go/ingitdb v0.11.7
 	github.com/ingr-io/ingr-go v0.0.2
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/rivo/uniseg v0.4.7
 	github.com/spf13/cobra v1.10.2
-	github.com/strongo/buildinfo v0.3.16
+	github.com/strongo/buildinfo v0.3.17
 	github.com/strongo/cli-helpers v0.27.3
 	go.uber.org/mock v0.6.0
 	golang.org/x/sys v0.51.0
@@ -27,11 +27,11 @@ require (
 
 require (
 	charm.land/tone v0.2.0 // indirect
-	github.com/RoaringBitmap/roaring/v2 v2.34.0 // indirect
-	github.com/bits-and-blooms/bitset v1.29.0 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.37.0 // indirect
+	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94 // indirect
-	github.com/charmbracelet/x/ansi v0.12.0 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4 // indirect
+	github.com/charmbracelet/x/ansi v0.12.3 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
 	github.com/charmbracelet/x/windows v0.2.2 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
@@ -40,8 +40,8 @@ require (
 	github.com/google/go-github/v88 v88.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
-	github.com/mattn/go-runewidth v0.0.31 // indirect
+	github.com/lucasb-eyer/go-colorful v1.5.0 // indirect
+	github.com/mattn/go-runewidth v0.0.34 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
 	github.com/muesli/mango v0.2.0 // indirect
@@ -51,8 +51,8 @@ require (
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/strongo/random v0.0.3 // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
-	go.starlark.net v0.0.0-20261021141710-4f4267fb140d // indirect
+	go.starlark.net v0.0.0-20261221180255-43101ead1d42 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/term v0.45.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
